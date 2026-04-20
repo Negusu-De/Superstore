@@ -1,4 +1,4 @@
-# 🛒 Superstore Sales Analysis Project
+# Superstore Sales Analysis Project
 
 **Kaggle:-** https://www.kaggle.com/code/nigusudemelash/superstore 
 ## Project Overview
